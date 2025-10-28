@@ -1,0 +1,51 @@
+{
+  "name": "react-bottom-sheet",
+  "version": "0.0.1",
+  "description": "A performant, accessible, feature-rich bottom sheet component for React web applications",
+  "private": true,
+  "packageManager": "pnpm@10.11.1",
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "test": "turbo test",
+    "test:watch": "turbo test:watch",
+    "test:ui": "turbo test:ui",
+    "test:coverage": "turbo test:coverage",
+    "test:e2e": "turbo test:e2e",
+    "test:e2e:ui": "turbo test:e2e -- --ui",
+    "test:e2e:headed": "turbo test:e2e -- --headed",
+    "lint": "turbo lint",
+    "type-check": "turbo type-check",
+    "clean": "turbo clean",
+    "changeset": "changeset",
+    "version-packages": "changeset version"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.1",
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "turbo": "^1.11.2",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "keywords": [
+    "react",
+    "bottom-sheet",
+    "drawer",
+    "modal",
+    "sheet",
+    "accessible",
+    "mobile",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "Your Name <your.email@example.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/react-bottom-sheet.git"
+  },
+  "homepage": "https://react-bottom-sheet.dev"
+}
