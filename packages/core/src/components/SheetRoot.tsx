@@ -4,7 +4,7 @@ import React, { useRef, useEffect } from 'react';
 import { SheetContext } from './SheetContext';
 import { useSheetState } from '../hooks/useSheetState';
 import { createPlatformAdapter } from '../platform/factory';
-import { SheetDirection } from '../types';
+import { SheetDirection, SheetState } from '../types';
 
 export interface SheetRootProps {
   children: React.ReactNode;
@@ -70,13 +70,21 @@ export function SheetRoot({
   }, [controlledOpen, state.status, actions]);
 
   // Handle callbacks
+  const prevStatusRef = useRef<SheetState['status']>('closed');
   useEffect(() => {
-    if (state.status === 'open') {
+    const currentStatus = state.status;
+    const prevStatus = prevStatusRef.current;
+    
+    if ((currentStatus === 'opening' || currentStatus === 'open') && prevStatus === 'closed') {
       onOpen?.();
-    } else if (state.status === 'closed') {
+      onOpenChange?.(true);
+    } else if (currentStatus === 'closed' && prevStatus !== 'closed') {
       onClose?.();
+      onOpenChange?.(false);
     }
-  }, [state.status, onOpen, onClose]);
+    
+    prevStatusRef.current = currentStatus;
+  }, [state.status, onOpen, onClose, onOpenChange]);
 
   // Handle drag callbacks
   useEffect(() => {

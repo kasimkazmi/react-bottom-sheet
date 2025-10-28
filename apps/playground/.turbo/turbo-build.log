@@ -1,0 +1,29 @@
+
+> @react-bottom-sheet/playground@0.0.1 build D:\Ongoing Projects\NPM Packages\react-bottom-sheet\apps\playground
+> next build
+
+ ⚠ Invalid next.config.js options detected: 
+ ⚠     Unrecognized key(s) in object: 'swcMinify'
+ ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+   ▲ Next.js 16.0.1 (Turbopack)
+
+   Running TypeScript ...
+
+   We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+   The following mandatory changes were made to your tsconfig.json:
+
+   	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 15.4s
+   Collecting page data ...
+   Generating static pages (0/3) ...
+ ✓ Generating static pages (3/3) in 8.7s
+   Finalizing page optimization ...
+
+Route (pages)
+┌ ○ / (1465 ms)
+└ ○ /404
+
+○  (Static)  prerendered as static content
+

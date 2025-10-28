@@ -42,10 +42,10 @@
     "typescript"
   ],
   "license": "MIT",
-  "author": "Your Name <your.email@example.com>",
+  "author": "Kasim Kazmi <kasimdev07@gmail.com>",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/react-bottom-sheet.git"
+    "url": "https://github.com/kasimkazmi/react-bottom-sheet.git"
   },
   "homepage": "https://react-bottom-sheet.dev"
 }

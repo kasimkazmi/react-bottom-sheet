@@ -1,0 +1,450 @@
+
+> @react-bottom-sheet/core@0.0.1 test D:\Ongoing Projects\NPM Packages\react-bottom-sheet\packages\core
+> vitest
+
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+
+[7m[1m[34m DEV [39m[22m[27m [34mv1.6.1[39m [90mD:/Ongoing Projects/NPM Packages/react-bottom-sheet/packages/core[39m
+
+ [32m✓[39m src/test/useSheetState.test.ts [2m ([22m[2m9 tests[22m[2m)[22m[33m 441[2mms[22m[39m
+ [33m❯[39m src/test/Sheet.test.tsx [2m ([22m[2m7 tests[22m [2m|[22m [31m7 failed[39m[2m)[22m[33m 827[2mms[22m[39m
+[31m   [33m❯[31m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22mrenders trigger and content correctly[39m
+[31m     → Unable to find an element by: [data-testid="trigger"]
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<button[31m
+      [33mdata-sheet-trigger[31m=[32m""[31m
+      [33mtype[31m=[32m"button"[31m
+    [36m>[31m
+      [0mOpen Sheet[0m
+    [36m</button>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"closed"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"closed"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [36m<div>[31m
+        [0mSheet Content[0m
+      [36m</div>[31m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[31m   [33m❯[31m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22mopens and closes sheet when trigger is clicked[39m
+[31m     → Unable to find an element by: [data-testid="trigger"]
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<button[31m
+      [33mdata-sheet-trigger[31m=[32m""[31m
+      [33mtype[31m=[32m"button"[31m
+    [36m>[31m
+      [0mOpen Sheet[0m
+    [36m</button>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"closed"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"closed"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [36m<div>[31m
+        [0mSheet Content[0m
+      [36m</div>[31m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[31m   [33m❯[31m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22mcalls onOpenChange when sheet state changes[39m
+[31m     → Unable to find an element by: [data-testid="trigger"]
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<button[31m
+      [33mdata-sheet-trigger[31m=[32m""[31m
+      [33mtype[31m=[32m"button"[31m
+    [36m>[31m
+      [0mOpen Sheet[0m
+    [36m</button>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"closed"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"closed"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [36m<div>[31m
+        [0mSheet Content[0m
+      [36m</div>[31m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[31m   [33m❯[31m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22mrespects controlled open state[39m
+[31m     → Unable to find an element by: [data-testid="content"]
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<button[31m
+      [33mdata-sheet-trigger[31m=[32m""[31m
+      [33mtype[31m=[32m"button"[31m
+    [36m>[31m
+      [0mOpen Sheet[0m
+    [36m</button>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"open"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"open"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [36m<div>[31m
+        [0mSheet Content[0m
+      [36m</div>[31m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[31m   [33m❯[31m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22msupports different directions[39m
+[31m     → Unable to find an element by: [data-testid="content"]
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"open"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"open"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; top: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [0mContent[0m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[31m   [33m❯[31m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22msupports snap points[39m
+[31m     → Unable to find an element by: [data-testid="content"]
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"open"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"open"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [0mContent[0m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[31m   [33m❯[31m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22mcan be made non-dismissible[39m
+[31m     → Unable to find an element by: [data-testid="content"]
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"open"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"open"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [0mContent[0m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+ [32m✓[39m src/test/sheetReducer.test.ts [2m ([22m[2m13 tests[22m[2m)[22m[90m 99[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[1m[7m Failed Tests 7 [27m[22m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22mrenders trigger and content correctly
+[31m[1mTestingLibraryElementError[22m: Unable to find an element by: [data-testid="trigger"]
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[2m | [22m[1m[32m2 passed[39m[22m[90m (3)[39m
+Ignored nodes: comments, script, style
+[2m      Tests [22m [1m[31m7 failed[39m[22m[2m | [22m[1m[32m22 passed[39m[22m[90m (29)[39m
+[2m   Start at [22m 16:52:10
+[36m<body>[31m
+  [36m<div>[31m
+[2m   Duration [22m 28.88s[2m (transform 4.84s, setup 19.85s, collect 6.25s, tests 1.37s, environment 33.96s, prepare 6.28s)[22m
+
+
+[1m[7m[31m FAIL [39m[27m[22m[31m Tests failed. Watching for file changes...[39m
+       [2mpress [22m[1mh[22m[2m to show help[22m[2m, [22m[2mpress [22m[1mq[22m[2m to quit[22m
+    [36m<button[31m
+      [33mdata-sheet-trigger[31m=[32m""[31m
+      [33mtype[31m=[32m"button"[31m
+    [36m>[31m
+      [0mOpen Sheet[0m
+    [36m</button>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"closed"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"closed"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [36m<div>[31m
+        [0mSheet Content[0m
+      [36m</div>[31m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[90m [2m❯[22m Object.getElementError ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/config.js:[2m37:19[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m76:38[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m52:17[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m95:19[22m[39m
+[36m [2m❯[22m src/test/Sheet.test.tsx:[2m16:19[22m[39m
+    [90m 14| [39m    )[33m;[39m
+    [90m 15| [39m
+    [90m 16| [39m    [34mexpect[39m(screen[33m.[39m[34mgetByTestId[39m([32m'trigger'[39m))[33m.[39m[34mtoBeInTheDocument[39m()[33m;[39m
+    [90m   | [39m                  [31m^[39m
+    [90m 17| [39m    [34mexpect[39m(screen[33m.[39m[34mgetByTestId[39m([32m'content'[39m))[33m.[39m[34mtoBeInTheDocument[39m()[33m;[39m
+    [90m 18| [39m  })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/7]⎯[22m[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22mopens and closes sheet when trigger is clicked
+[31m[1mTestingLibraryElementError[22m: Unable to find an element by: [data-testid="trigger"]
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<button[31m
+      [33mdata-sheet-trigger[31m=[32m""[31m
+      [33mtype[31m=[32m"button"[31m
+    [36m>[31m
+      [0mOpen Sheet[0m
+    [36m</button>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"closed"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"closed"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [36m<div>[31m
+        [0mSheet Content[0m
+      [36m</div>[31m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[90m [2m❯[22m Object.getElementError ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/config.js:[2m37:19[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m76:38[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m52:17[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m95:19[22m[39m
+[36m [2m❯[22m src/test/Sheet.test.tsx:[2m30:28[22m[39m
+    [90m 28| [39m    )[33m;[39m
+    [90m 29| [39m
+    [90m 30| [39m    [35mconst[39m trigger [33m=[39m screen[33m.[39m[34mgetByTestId[39m([32m'trigger'[39m)[33m;[39m
+    [90m   | [39m                           [31m^[39m
+    [90m 31| [39m    [35mconst[39m content [33m=[39m screen[33m.[39m[34mgetByTestId[39m([32m'content'[39m)[33m;[39m
+    [90m 32| [39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/7]⎯[22m[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22mcalls onOpenChange when sheet state changes
+[31m[1mTestingLibraryElementError[22m: Unable to find an element by: [data-testid="trigger"]
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<button[31m
+      [33mdata-sheet-trigger[31m=[32m""[31m
+      [33mtype[31m=[32m"button"[31m
+    [36m>[31m
+      [0mOpen Sheet[0m
+    [36m</button>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"closed"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"closed"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [36m<div>[31m
+        [0mSheet Content[0m
+      [36m</div>[31m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[90m [2m❯[22m Object.getElementError ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/config.js:[2m37:19[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m76:38[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m52:17[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m95:19[22m[39m
+[36m [2m❯[22m src/test/Sheet.test.tsx:[2m56:28[22m[39m
+    [90m 54| [39m    )[33m;[39m
+    [90m 55| [39m
+    [90m 56| [39m    [35mconst[39m trigger [33m=[39m screen[33m.[39m[34mgetByTestId[39m([32m'trigger'[39m)[33m;[39m
+    [90m   | [39m                           [31m^[39m
+    [90m 57| [39m    fireEvent[33m.[39m[34mclick[39m(trigger)[33m;[39m
+    [90m 58| [39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/7]⎯[22m[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22mrespects controlled open state
+[31m[1mTestingLibraryElementError[22m: Unable to find an element by: [data-testid="content"]
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<button[31m
+      [33mdata-sheet-trigger[31m=[32m""[31m
+      [33mtype[31m=[32m"button"[31m
+    [36m>[31m
+      [0mOpen Sheet[0m
+    [36m</button>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"open"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"open"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [36m<div>[31m
+        [0mSheet Content[0m
+      [36m</div>[31m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[90m [2m❯[22m Object.getElementError ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/config.js:[2m37:19[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m76:38[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m52:17[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m95:19[22m[39m
+[36m [2m❯[22m src/test/Sheet.test.tsx:[2m74:28[22m[39m
+    [90m 72| [39m    )[33m;[39m
+    [90m 73| [39m
+    [90m 74| [39m    [35mconst[39m content [33m=[39m screen[33m.[39m[34mgetByTestId[39m([32m'content'[39m)[33m;[39m
+    [90m   | [39m                           [31m^[39m
+    [90m 75| [39m    [34mexpect[39m(content)[33m.[39m[34mtoHaveAttribute[39m([32m'data-sheet-state'[39m[33m,[39m [32m'open'[39m)[33m;[39m
+    [90m 76| [39m  })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/7]⎯[22m[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22msupports different directions
+[31m[1mTestingLibraryElementError[22m: Unable to find an element by: [data-testid="content"]
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"open"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"open"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; top: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [0mContent[0m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[90m [2m❯[22m Object.getElementError ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/config.js:[2m37:19[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m76:38[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m52:17[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m95:19[22m[39m
+[36m [2m❯[22m src/test/Sheet.test.tsx:[2m85:26[22m[39m
+    [90m 83| [39m    )[33m;[39m
+    [90m 84| [39m
+    [90m 85| [39m    [35mlet[39m content [33m=[39m screen[33m.[39m[34mgetByTestId[39m([32m'content'[39m)[33m;[39m
+    [90m   | [39m                         [31m^[39m
+    [90m 86| [39m    [34mexpect[39m(content)[33m.[39m[34mtoHaveStyle[39m({ top[33m:[39m [32m'0px'[39m })[33m;[39m
+    [90m 87| [39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/7]⎯[22m[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22msupports snap points
+[31m[1mTestingLibraryElementError[22m: Unable to find an element by: [data-testid="content"]
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"open"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"open"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [0mContent[0m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[90m [2m❯[22m Object.getElementError ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/config.js:[2m37:19[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m76:38[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m52:17[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m95:19[22m[39m
+[36m [2m❯[22m src/test/Sheet.test.tsx:[2m108:28[22m[39m
+    [90m106| [39m
+    [90m107| [39m    [90m// Snap points should be parsed and available in context[39m
+    [90m108| [39m    [35mconst[39m content [33m=[39m screen[33m.[39m[34mgetByTestId[39m([32m'content'[39m)[33m;[39m
+    [90m   | [39m                           [31m^[39m
+    [90m109| [39m    [34mexpect[39m(content)[33m.[39m[34mtoBeInTheDocument[39m()[33m;[39m
+    [90m110| [39m  })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/7]⎯[22m[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/test/Sheet.test.tsx[2m > [22mSheet Component[2m > [22mcan be made non-dismissible
+[31m[1mTestingLibraryElementError[22m: Unable to find an element by: [data-testid="content"]
+
+Ignored nodes: comments, script, style
+[36m<body>[31m
+  [36m<div>[31m
+    [36m<div[31m
+      [33manimate[31m=[32m"open"[31m
+      [33mdata-sheet-content[31m=[32m""[31m
+      [33mdata-sheet-state[31m=[32m"open"[31m
+      [33minitial[31m=[32m"closed"[31m
+      [33mstyle[31m=[32m"position: fixed; bottom: 0px; left: 0px; right: 0px; z-index: 50;"[31m
+      [33mtransition[31m=[32m"[object Object]"[31m
+      [33mvariants[31m=[32m"[object Object]"[31m
+    [36m>[31m
+      [0mContent[0m
+    [36m</div>[31m
+  [36m</div>[31m
+[36m</body>[31m[39m
+[90m [2m❯[22m Object.getElementError ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/config.js:[2m37:19[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m76:38[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m52:17[22m[39m
+[90m [2m❯[22m ../../node_modules/.pnpm/@testing-library+dom@9.3.4/node_modules/@testing-library/dom/dist/query-helpers.js:[2m95:19[22m[39m
+[36m [2m❯[22m src/test/Sheet.test.tsx:[2m119:28[22m[39m
+    [90m117| [39m    )[33m;[39m
+    [90m118| [39m
+    [90m119| [39m    [35mconst[39m content [33m=[39m screen[33m.[39m[34mgetByTestId[39m([32m'content'[39m)[33m;[39m
+    [90m   | [39m                           [31m^[39m
+    [90m120| [39m    [34mexpect[39m(content)[33m.[39m[34mtoBeInTheDocument[39m()[33m;[39m
+    [90m121| [39m  })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/7]⎯[22m[39m
+

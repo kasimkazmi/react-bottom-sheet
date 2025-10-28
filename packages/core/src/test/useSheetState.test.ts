@@ -78,8 +78,8 @@ describe('useSheetState', () => {
     });
     
     expect(result.current.state.status).toBe('dragging');
-    expect(result.current.state.distance).toBe(100);
-    expect(result.current.state.velocity).toBe(0.5);
+    expect((result.current.state as any).distance).toBe(100);
+    expect((result.current.state as any).velocity).toBe(0.5);
   });
 
   it('handles snap to action', () => {
@@ -100,7 +100,7 @@ describe('useSheetState', () => {
     });
     
     expect(result.current.state.status).toBe('snapping');
-    expect(result.current.state.targetPoint).toBe(0.5);
+    expect((result.current.state as any).targetPoint).toBe(0.5);
   });
 
   it('completes animations correctly', () => {

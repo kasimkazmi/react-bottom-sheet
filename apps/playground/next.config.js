@@ -1,9 +1,8 @@
-import type { NextConfig } from 'next';
-
-const nextConfig: NextConfig = {
+/** @type {import('next').NextConfig} */
+const nextConfig = {
   reactStrictMode: true,
   swcMinify: true,
   transpilePackages: ['@react-bottom-sheet/core'],
 };
 
-export default nextConfig;
+module.exports = nextConfig;

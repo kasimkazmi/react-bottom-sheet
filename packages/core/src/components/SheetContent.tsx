@@ -9,12 +9,14 @@ export interface SheetContentProps {
   children: React.ReactNode;
   className?: string;
   style?: React.CSSProperties;
+  'data-testid'?: string;
 }
 
 export function SheetContent({ 
   children, 
   className,
-  style 
+  style,
+  'data-testid': dataTestId
 }: SheetContentProps) {
   const { state, actions, config, refs } = useSheetContext();
   
@@ -75,6 +77,7 @@ export function SheetContent({
         stiffness: 300,
       }}
       data-sheet-content=""
+      data-testid={dataTestId}
       data-sheet-state={isOpen ? 'open' : 'closed'}
     >
       {children}

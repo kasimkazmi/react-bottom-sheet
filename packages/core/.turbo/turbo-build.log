@@ -1,0 +1,25 @@
+
+> @react-bottom-sheet/core@0.0.1 build D:\Ongoing Projects\NPM Packages\react-bottom-sheet\packages\core
+> tsup
+
+[34mCLI[39m Building entry: src/index.ts
+[34mCLI[39m Using tsconfig: tsconfig.json
+[34mCLI[39m tsup v8.5.0
+[34mCLI[39m Using tsup config: D:\Ongoing Projects\NPM Packages\react-bottom-sheet\packages\core\tsup.config.ts
+[34mCLI[39m Target: es2022
+[34mCLI[39m Cleaning output folder
+[34mCJS[39m Build start
+[34mESM[39m Build start
+[34mDTS[39m Build start
+dist/index.js (1:0): Module level directives cause errors when bundled, "use client" in "dist/index.js" was ignored.
+dist/index.mjs (1:0): Module level directives cause errors when bundled, "use client" in "dist/index.mjs" was ignored.
+[32mESM[39m [1mdist\index.mjs     [22m[32m8.30 KB[39m
+[32mESM[39m [1mdist\index.mjs.map [22m[32m37.07 KB[39m
+[32mESM[39m ⚡️ Build success in 5871ms
+[32mCJS[39m [1mdist\index.js     [22m[32m8.55 KB[39m
+[32mCJS[39m [1mdist\index.js.map [22m[32m37.07 KB[39m
+[32mCJS[39m ⚡️ Build success in 5872ms
+"Build completed successfully!"
+[32mDTS[39m ⚡️ Build success in 20459ms
+[32mDTS[39m [1mdist\index.d.ts  [22m[32m5.26 KB[39m
+[32mDTS[39m [1mdist\index.d.mts [22m[32m5.26 KB[39m

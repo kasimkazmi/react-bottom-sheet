@@ -8,13 +8,15 @@ export interface SheetTriggerProps {
   asChild?: boolean;
   className?: string;
   style?: React.CSSProperties;
+  'data-testid'?: string;
 }
 
 export function SheetTrigger({ 
   children, 
   asChild = false,
   className,
-  style 
+  style,
+  'data-testid': dataTestId
 }: SheetTriggerProps) {
   const { actions } = useSheetContext();
 
@@ -27,6 +29,7 @@ export function SheetTrigger({
       onClick: handleClick,
       className: `${children.props.className || ''} ${className || ''}`.trim(),
       style: { ...children.props.style, ...style },
+      'data-testid': dataTestId,
     });
   }
 
@@ -36,6 +39,7 @@ export function SheetTrigger({
       className={className}
       style={style}
       onClick={handleClick}
+      data-testid={dataTestId}
       data-sheet-trigger=""
     >
       {children}

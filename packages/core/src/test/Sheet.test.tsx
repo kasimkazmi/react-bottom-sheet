@@ -1,6 +1,8 @@
+import React from 'react';
 import { render, screen, fireEvent, waitFor } from '@testing-library/react';
 import { describe, it, expect, vi } from 'vitest';
 import { Sheet } from '../index';
+import '@testing-library/jest-dom';
 
 describe('Sheet Component', () => {
   it('renders trigger and content correctly', () => {
@@ -31,11 +33,11 @@ describe('Sheet Component', () => {
     const content = screen.getByTestId('content');
 
     // Initially closed
-    expect(content).toHaveAttribute('data-sheet-state', 'closed');
+    expect(content.getAttribute('data-sheet-state')).toBe('closed');
 
     // Click to open
     fireEvent.click(trigger);
-    
+
     await waitFor(() => {
       expect(content).toHaveAttribute('data-sheet-state', 'open');
     });
@@ -56,9 +58,14 @@ describe('Sheet Component', () => {
     const trigger = screen.getByTestId('trigger');
     fireEvent.click(trigger);
 
+    // Wait for the sheet to be in open state
     await waitFor(() => {
-      expect(onOpenChange).toHaveBeenCalledWith(true);
+      const content = screen.getByTestId('content');
+      expect(content).toHaveAttribute('data-sheet-state', 'open');
     });
+
+    // The callback should be called when the state reaches 'open'
+    expect(onOpenChange).toHaveBeenCalledWith(true);
   });
 
   it('respects controlled open state', () => {
